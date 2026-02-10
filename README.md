@@ -23,6 +23,7 @@ Data submission & cancel/reset options
 ⚠️ Notes
 This project was created for learning purposes and is not an official emergency service application.
 The “911” call button is a UI simulation and does not place real calls.
+📬 Author Selamawit Mekbib Computer Science Undergraduate (Unity University) GitHub: Selam-Tech
 
 ▶️ How to Run
 Clone the repository:
